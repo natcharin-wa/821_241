@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>สมัครสมาชิก Lunar Learning</title>
+</head>
+<body>
+
+    <!-- ชื่อเว็บไซต์ / หัวข้อ -->
+    <h1>Lunar Learning</h1>
+    <p>สมัครสมาชิก (Register)</p>
+
+    <form>
+
+        <!-- ข้อมูลบัญชี -->
+        <fieldset>
+            <legend>ข้อมูลบัญชี (Account Information)</legend>
+
+            <p>
+                <label for="username">ชื่อผู้ใช้งาน / Username *</label><br>
+                <input type="text" id="username" name="username"
+                    placeholder="กรุณากรอกชื่อผู้ใช้งาน" required>
+            </p>
+
+            <p>
+                <label for="password">รหัสผ่าน / Password *</label><br>
+                <input type="password" id="password" name="password"
+                    placeholder="กรุณากรอกรหัสผ่าน" required>
+            </p>
+
+            <p>
+                <label for="confirm">ยืนยันรหัสผ่าน / Confirm Password *</label><br>
+                <input type="password" id="confirm" name="confirm"
+                    placeholder="กรุณากรอกรหัสผ่านอีกครั้ง" required>
+            </p>
+
+        </fieldset>
+
+        <!-- ข้อมูลส่วนตัว -->
+        <fieldset>
+            <legend>ข้อมูลส่วนตัว (Personal Information)</legend>
+
+            <p>คุณเป็นคนไทยหรือไม่? / Are you a Thai national? *</p>
+            <input type="radio" id="thai" name="nationality_check" value="thai" required>
+            <label for="thai">ใช่ / Yes</label>
+
+            <input type="radio" id="notthai" name="nationality_check" value="notthai">
+            <label for="notthai">ไม่ใช่ / No</label>
+
+            <p>
+                <label for="idcard">เลขประจำตัวประชาชน / ID Card / Passport number *</label><br>
+                <input type="text" id="idcard" name="idcard"
+                    placeholder="กรุณากรอกเลขประจำตัวประชาชนหรือเลขพาสปอร์ต" required>
+            </p>
+
+            <p>
+                <label for="prefix">คำนำหน้า / Prefix *</label><br>
+                <select id="prefix" name="prefix" required>
+                    <option value="">-- เลือกคำนำหน้า --</option>
+                    <option value="นาย">นาย / Mr.</option>
+                    <option value="นาง">นาง / Mrs.</option>
+                    <option value="นางสาว">นางสาว / Miss</option>
+                </select>
+            </p>
+
+            <p>
+                <label for="firstname">ชื่อภาษาไทย / First Name (Thai) *</label><br>
+                <input type="text" id="firstname" name="firstname"
+                    placeholder="กรุณากรอกชื่อ" required>
+            </p>
+
+            <p>
+                <label for="lastname">นามสกุลภาษาไทย / Last Name (Thai) *</label><br>
+                <input type="text" id="lastname" name="lastname"
+                    placeholder="กรุณากรอกนามสกุล" required>
+            </p>
+
+            <p>
+                <label for="engfirstname">ชื่อภาษาอังกฤษ / First Name (English) *</label><br>
+                <input type="text" id="engfirstname" name="engfirstname"
+                    placeholder="กรุณากรอกชื่อภาษาอังกฤษ" required>
+            </p>
+
+            <p>
+                <label for="engmiddlename">ชื่อกลางภาษาอังกฤษ / Middle Name (English)</label><br>
+                <input type="text" id="engmiddlename" name="engmiddlename"
+                    placeholder="กรุณากรอกชื่อกลางภาษาอังกฤษ">
+            </p>
+
+            <p>
+                <label for="englastname">นามสกุลภาษาอังกฤษ / Last Name (English) *</label><br>
+                <input type="text" id="englastname" name="englastname"
+                    placeholder="กรุณากรอกนามสกุลภาษาอังกฤษ" required>
+            </p>
+
+            <p>
+                <label for="email">อีเมล / Email *</label><br>
+                <input type="email" id="email" name="email"
+                    placeholder="กรุณากรอกอีเมล" required>
+            </p>
+
+            <p>
+                <label for="phone">เบอร์โทรศัพท์มือถือ / Mobile Phone *</label><br>
+                <input type="tel" id="phone" name="phone"
+                    placeholder="กรุณากรอกเบอร์โทรศัพท์" required>
+            </p>
+
+            <p>
+                <label for="birthdate">วันเกิด / Date of Birth *</label><br>
+                <input type="date" id="birthdate" name="birthdate" required>
+            </p>
+
+            <p>
+                <label for="nationality">สัญชาติ / Nationality *</label><br>
+                <select id="nationality" name="nationality" required>
+                    <option value="">-- เลือกสัญชาติ / Select Nationality --</option>
+                    <option value="ไทย">ไทย / Thai</option>
+                    <option value="จีน">จีน / Chinese</option>
+                    <option value="ญี่ปุ่น">ญี่ปุ่น / Japanese</option>
+                    <option value="เกาหลีใต้">เกาหลีใต้ / South Korean</option>
+                    <option value="เกาหลีเหนือ">เกาหลีเหนือ / North Korean</option>
+                    <option value="ไต้หวัน">ไต้หวัน / Taiwanese</option>
+                    <option value="เวียดนาม">เวียดนาม / Vietnamese</option>
+                    <option value="ลาว">ลาว / Lao</option>
+                    <option value="กัมพูชา">กัมพูชา / Cambodian</option>
+                    <option value="เมียนมา">เมียนมา / Myanmar</option>
+                    <option value="มาเลเซีย">มาเลเซีย / Malaysian</option>
+                    <option value="สิงคโปร์">สิงคโปร์ / Singaporean</option>
+                    <option value="อินโดนีเซีย">อินโดนีเซีย / Indonesian</option>
+                    <option value="ฟิลิปปินส์">ฟิลิปปินส์ / Filipino</option>
+                    <option value="อินเดีย">อินเดีย / Indian</option>
+                    <option value="ปากีสถาน">ปากีสถาน / Pakistani</option>
+                    <option value="บังกลาเทศ">บังกลาเทศ / Bangladeshi</option>
+                    <option value="เนปาล">เนปาล / Nepalese</option>
+                    <option value="ศรีลังกา">ศรีลังกา / Sri Lankan</option>
+                    <option value="ตุรกี">ตุรกี / Turkish</option>
+                    <option value="อังกฤษ">อังกฤษ / British</option>
+                    <option value="ฝรั่งเศส">ฝรั่งเศส / French</option>
+                    <option value="เยอรมนี">เยอรมนี / German</option>
+                    <option value="อิตาลี">อิตาลี / Italian</option>
+                    <option value="สเปน">สเปน / Spanish</option>
+                    <option value="สวิตเซอร์แลนด์">สวิตเซอร์แลนด์ / Swiss</option>
+                    <option value="เนเธอร์แลนด์">เนเธอร์แลนด์ / Dutch</option>
+                    <option value="สวีเดน">สวีเดน / Swedish</option>
+                    <option value="นอร์เวย์">นอร์เวย์ / Norwegian</option>
+                    <option value="รัสเซีย">รัสเซีย / Russian</option>
+                    <option value="ยูเครน">ยูเครน / Ukrainian</option>
+                    <option value="สหรัฐอเมริกา">สหรัฐอเมริกา / American</option>
+                    <option value="แคนาดา">แคนาดา / Canadian</option>
+                    <option value="เม็กซิโก">เม็กซิโก / Mexican</option>
+                    <option value="บราซิล">บราซิล / Brazilian</option>
+                    <option value="ออสเตรเลีย">ออสเตรเลีย / Australian</option>
+                    <option value="นิวซีแลนด์">นิวซีแลนด์ / New Zealander</option>
+                    <option value="แอฟริกาใต้">แอฟริกาใต้ / South African</option>
+                </select>
+            </p>
+
+            <p>
+                <label for="gender">เพศ / Gender *</label><br>
+                <select id="gender" name="gender" required>
+                    <option value="">-- เลือกเพศ / Select Gender --</option>
+                    <option value="male">ชาย / Male</option>
+                    <option value="female">หญิง / Female</option>
+                </select>
+            </p>
+
+            <p>
+                <label for="occupation">อาชีพ / สถานะการทำงานปัจจุบัน / Occupation or Current Employment Status *</label><br>
+                <select id="occupation" name="occupation" required>
+                    <option value="">-- เลือกอาชีพ / Select Occupation --</option>
+                    <option value="student">นักเรียน / นักศึกษา / Student</option>
+                    <option value="government">ข้าราชการ / Government Employee</option>
+                    <option value="private">พนักงานบริษัทเอกชน / Private Company Employee</option>
+                    <option value="state_enterprise">พนักงานรัฐวิสาหกิจ / State Enterprise Employee</option>
+                    <option value="business">เจ้าของกิจการ / ธุรกิจส่วนตัว / Business Owner or Self-employed</option>
+                    <option value="agriculture">เกษตรกร / Farmer</option>
+                    <option value="freelance">อาชีพอิสระ / Freelancer</option>
+                    <option value="employee">รับจ้างทั่วไป / General Worker</option>
+                    <option value="trade">ค้าขาย / Merchant or Seller</option>
+                    <option value="homemaker">แม่บ้าน / พ่อบ้าน / Homemaker</option>
+                    <option value="unemployed">ไม่ได้ประกอบอาชีพ / Unemployed</option>
+                    <option value="retired">เกษียณอายุ / Retired</option>
+                </select>
+            </p>
+
+        </fieldset>
+
+        <!-- ยอมรับเงื่อนไข -->
+        <input type="hidden" name="source" value="html-class">
+
+        <p>
+            <input type="checkbox" id="accept" name="accept" value="yes" required>
+            <label for="accept">ยอมรับ <a href="#" target="_blank">เงื่อนไขการสมัครสมาชิก / Registration Terms and Conditions</a> *</label>
+        </p>
+
+        <p>
+            <button type="submit">ลงทะเบียน / Register</button>
+            <button type="reset">ล้างข้อมูล / Reset</button>
+        </p>
+
+    </form>
+
+</body>
+</html>
